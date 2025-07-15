@@ -1,0 +1,27 @@
+.reportesA-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to right, #6bc1b2, #3c8574); /* Gradiente en tonos esmeralda */
+  border-radius: 10px;
+  height: 100vh;
+}
+
+.container {
+  display: flex; /* Flex para alinear los gráficos */
+  justify-content: space-between; /* Espaciado entre gráficos */
+  margin-top: 20px; /* Margen superior para centrar mejor el contenido */
+}
+
+.card {
+  flex: 1; /* Cada tarjeta ocupa un espacio igual */
+  margin: 0 10px; /* Margen horizontal entre tarjetas */
+}
+
+.canvas {
+  height: 200px; /* Ajusta el tamaño del canvas si es necesario */
+}
+
+

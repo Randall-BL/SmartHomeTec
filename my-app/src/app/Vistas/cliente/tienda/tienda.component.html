@@ -1,0 +1,20 @@
+<div class="tienda-container">
+  <h2>Tienda en línea</h2>
+  <button class="carrito-boton">
+    <li class="sidebar-item">
+      <a routerLink="/carrito" class="sidebar-link">
+        <i class="bi bi-cart"></i>
+        <span>Carrito</span>
+      </a>
+    </li>
+  </button>
+  <div class="productos-container">
+    <div *ngFor="let producto of productos" class="producto-card">
+      <p><strong>Nombre:</strong> {{ producto.Nombre }}</p>
+      <p><strong>Cantidad:</strong> {{ producto.Cantidad }}</p>
+      <p><strong>Distribuidor:</strong> {{ producto.Distribuidor }}</p>
+      <p><strong>Región:</strong> {{ producto.Region }}</p>
+      <button (click)="anadirAlCarrito(producto)">Añadir al carrito</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,72 @@
+.tienda-container {
+  padding: 20px;
+}
+
+.productos-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Dividir en 4 columnas iguales */
+  gap: 20px; /* Añade un espacio de 20px entre las columnas */
+}
+
+.producto-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Alinear contenido a la izquierda */
+  justify-content: space-between;
+  min-height: 200px; /* Asegurar que todas las tarjetas tengan la misma altura */
+}
+
+.producto-card h3 {
+  margin-bottom: 10px;
+}
+
+.producto-card p {
+  margin: 5px 0;
+}
+
+.producto-card button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.producto-card button:hover {
+  background-color: #0056b3;
+}
+
+/* Estilos del botón de carrito */
+.carrito-boton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #f8f9fa; /* Fondo gris claro */
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.carrito-boton a {
+  color: black; /* Cambiar el color del texto a negro */
+  text-decoration: none; /* Eliminar el subrayado */
+  display: flex;
+  align-items: center;
+}
+
+.carrito-boton a:hover {
+  text-decoration: underline; /* Opcional: Añadir subrayado al hacer hover */
+}
+
+.carrito-boton .sidebar-item {
+  list-style: none; /* Eliminar la viñeta (círculo negro) */
+}

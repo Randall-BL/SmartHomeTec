@@ -1,0 +1,59 @@
+<div class="wrapper">
+  <aside id="sidebar">
+    <div class="d-flex">
+      <button class="toggle-btn" type="button" (click)="toggleSidebar()">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="sidebar-logo">
+        <a>Menu</a>
+      </div>
+    </div>
+    <ul class="sidebar-nav">
+      <li class="sidebar-item">
+        <a routerLink="agregar-disp" class="sidebar-link">
+          <i class="bi bi-plus-circle"></i>
+          <span>Agregar</span>
+        </a>
+      </li>
+      <li class="sidebar-item">
+        <a routerLink="dashboard" class="sidebar-link">
+          <i class="bi bi-speedometer"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+      <li class="sidebar-item">
+        <a routerLink="gestion-distribuidores" class="sidebar-link">
+          <i class="bi bi-shop"></i>
+          <span>Gestión distribuidores</span>
+        </a>
+      </li>
+      <li class="sidebar-item">
+        <a routerLink="gestion-tipo" class="sidebar-link">
+          <i class="bi bi-display"></i>
+          <span>Gestión tipos de dispositivos</span>
+        </a>
+      </li>
+      <li class="sidebar-item">
+        <a routerLink="gestion-tienda" class="sidebar-link">
+          <i class="bi bi-cart-fill"></i>
+          <span>Gestión tienda</span>
+        </a>
+      </li>
+      <li class="sidebar-item">
+        <a routerLink="reportes-a" class="sidebar-link">
+          <i class="bi bi-flag"></i>
+          <span>Reportes</span>
+        </a>
+      </li>
+    </ul>
+    <div class="sidebar-footer">
+      <a href="#" class="sidebar-link">
+        <i class="bi bi-box-arrow-left"></i>
+        <span>Salir</span>
+      </a>
+    </div>
+  </aside>
+  <div class="main p-3">
+    <router-outlet></router-outlet>
+  </div>
+</div>

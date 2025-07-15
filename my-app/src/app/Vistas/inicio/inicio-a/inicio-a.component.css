@@ -1,0 +1,91 @@
+.inicio-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to right, #6bc1b2, #3c8574); /* Gradiente en tonos esmeralda */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  height: 100vh;
+}
+
+form {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.password-container {
+  display: flex;
+  align-items: center;
+}
+
+.password-container input {
+  flex-grow: 1;
+  margin-right: 5px; /* Espacio entre el input y el botón */
+}
+
+.password-container button {
+  width: 20%;
+  margin-left: 5px; /* Coloca el botón al lado del input */
+  padding: 5px;
+  background-color: #287d69; /* Color esmeralda oscuro para el botón */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  color: white; /* Color del texto en el botón */
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2b6656; /* Fondo esmeralda sobrio */
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button[type="submit"] {
+  width: 30%; /* Reduce el tamaño del botón Registrarse */
+  padding: 8px;
+  font-size: 18px;
+  background-color: #287d69; /* Esmeralda oscuro para el botón de envío */
+}
+
+.boton-volver {
+  width: 15%; /* Reduce el tamaño del botón Volver */
+  background-color: #2b6656; /* Esmeralda más sobrio */
+}
+
+.asterisco {
+  color: red;
+}
+
+.campo-requerido-texto {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 20px;
+}

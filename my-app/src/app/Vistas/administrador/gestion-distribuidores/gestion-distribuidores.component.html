@@ -1,0 +1,35 @@
+<div class="gestionD-container">
+  <h2>Registro Distribuidores</h2>
+  <form (ngSubmit)="Enviar()">
+
+    <!-- Indicador de campos requeridos -->
+    <p class="campo-requerido-texto">* Campo requerido</p>
+
+    <div class="form-container">
+      <div class="form-left">
+
+        <label for="cedula">Cédula Jurídica: <span class="asterisco">*</span></label>
+        <input type="number" id="cedula" name="cedula" [(ngModel)]="cedula" required placeholder="Ej: 3002398412">
+
+        <label for="nombre">Nombre: <span class="asterisco">*</span></label>
+        <input type="text" id="nombre" name="nombre" [(ngModel)]="nombre" required placeholder="Ej: Doofenshmirtz Malvados y Asociados">
+
+        <label for="region">Región: <span class="asterisco">*</span></label>
+        <!-- Selector de continentes -->
+        <select id="region" name="region" [(ngModel)]="region" required>
+          <option value="africa">África</option>
+          <option value="asia">Asia</option>
+          <option value="europa">Europa</option>
+          <option value="america-norte">América del Norte</option>
+          <option value="america-entral">América Central</option>
+          <option value="america-sur">América del Sur</option>
+          <option value="oceania">Oceanía</option>
+        </select>
+
+      </div>
+    </div>
+    <button type="submit">Registrar</button>
+  </form>
+
+  <button (click)="backToAdmin()" class="boton-volver" >Volver</button>
+</div>

@@ -1,0 +1,35 @@
+<div class="gestionT-container">
+  <h2>Gestión de los tipos de dispositivos</h2>
+  <form (ngSubmit)="Enviar()">
+
+    <!-- Indicador de campos requeridos -->
+    <p class="campo-requerido-texto">* Campo requerido</p>
+
+    <div class="form-container">
+      <div class="form-left">
+
+        <label for="nombre">Nombre del tipo de dispositivo: <span class="asterisco">*</span></label>
+        <input type="text" id="nombre" name="nombre" [(ngModel)]="nombre" required placeholder="Ej: Cámaras">
+
+        <label for="descripcion">Descripción del tipo de dispositivo: <span class="asterisco">*</span></label>
+        <input type="text" id="descripcion" name="descripcion" [(ngModel)]="descripcion" required placeholder="Ej: Resumen detallado de que hace el producto">
+
+        <label for="garantia">Garantia: <span class="asterisco">*</span></label>
+        <!-- Selector de continentes -->
+        <select id="garantia" name="garantia" [(ngModel)]="garantia" required>
+          <option value="1mes">1 mes</option>
+          <option value="3meses">3 meses</option>
+          <option value="6meses">6 meses</option>
+          <option value="1año">1 año</option>
+          <option value="3años">3 años</option>
+          <option value="5años">5 años</option>
+          <option value="dpv">De por vida</option>
+        </select>
+
+      </div>
+    </div>
+    <button type="submit">Registrar</button>
+  </form>
+
+  <button (click)="backToAdmin()" class="boton-volver" >Volver</button>
+</div>

@@ -1,0 +1,49 @@
+<div class="dispo-container">
+  <h2>Agregar Dispositivos</h2>
+  <form (ngSubmit)="Enviar()">
+
+    <!-- Indicador de campos requeridos -->
+    <p class="campo-requerido-texto">* Campo requerido</p>
+
+    <div class="form-container">
+      <div class="form-left">
+
+        <label for="nombre">Nombre del dispositivo: <span class="asterisco">*</span></label>
+        <input type="text" id="nombre" name="nombre" [(ngModel)]="nombre" required placeholder="Ej: Televisión">
+
+        <label for="tipo">Tipo de dispositivo: <span class="asterisco">*</span></label>
+        <input type="text" id="tipo" name="tipo" [(ngModel)]="tipo" required placeholder="Ej: Smart TV">
+
+        <label for="numeroserie">Número de serie: <span class="asterisco">*</span></label>
+        <input type="number" id="numeroserie" name="numeroserie" [(ngModel)]="numeroserie" required placeholder="Ej: 12345678">
+
+        <label for="marca">Marca: <span class="asterisco">*</span></label>
+        <input type="text" id="marca" name="marca" [(ngModel)]="marca" required placeholder="Ej: Samsung">
+
+        <label for="consumo">Consumo energético: <span class="asterisco">*</span></label>
+        <input id="consumo" name="consumo" type="number" [(ngModel)]="consumo" required placeholder="Ej: 21 kWh">
+
+        <!-- Campo para seleccionar la región -->
+        <label for="region">Región: <span class="asterisco">*</span></label>
+        <select id="region" name="region" [(ngModel)]="region" required>
+          <option value="africa">África</option>
+          <option value="asia">Asia</option>
+          <option value="europa">Europa</option>
+          <option value="america-norte">América del Norte</option>
+          <option value="america-central">América Central</option>
+          <option value="america-sur">América del Sur</option>
+          <option value="oceania">Oceanía</option>
+        </select>
+
+        <!-- Campo opcional para la descripción -->
+        <label for="descripcion">Descripción:</label>
+        <input type="text" id="descripcion" name="descripcion" [(ngModel)]="descripcion" placeholder="Ej: Descripción del dispositivo">
+
+      </div>
+    </div>
+
+    <button type="submit">Registrar</button>
+  </form>
+
+  <button (click)="backToAdmin()" class="boton-volver">Volver</button>
+</div>

@@ -1,0 +1,22 @@
+<div class="carrito-container">
+  <h2>Carrito de Compras</h2>
+
+  <!-- Verifica si hay un producto en el carrito -->
+  <div *ngIf="!carritoVacio(); else noProducto">
+    <h3>Carrito de Compras</h3>
+    <p>Producto: {{ producto.Nombre }}</p>
+    <p>Cantidad: {{ producto.Cantidad }}</p>
+    <p>Distribuidor: {{ producto.Distribuidor }}</p>
+    <p>Región: {{ producto.Region }}</p>
+    <button (click)="Comprar()">Comprar</button>
+  </div>
+  
+  <ng-template #noProducto>
+    <p>No hay productos en el carrito.</p>
+  </ng-template>
+  
+
+  <!-- El botón "Volver a la tienda" siempre aparece -->
+  <button (click)="backToTienda()" class="boton-volver">Volver a la tienda</button>
+</div>
+

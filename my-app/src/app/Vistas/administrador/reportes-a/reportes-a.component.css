@@ -1,0 +1,49 @@
+.reportes-container {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+h2{
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+button {
+  width: 15%;
+  padding: 10px;
+  background-color: #287d69;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.boton-volver {
+  width: 15%; /* Reduce el tamaño del botón Volver */
+  background-color: #2b6656;
+}
+
+.boton-container {
+  display: flex;
+  flex-direction: column; /* Coloca los botones uno encima de otro */
+  align-items: center; /* Centra los botones horizontalmente */
+}

@@ -1,0 +1,25 @@
+<div class="reportes-container">
+  <h2>Reporte de Distribuidores</h2>
+  <table>
+    <thead>
+    <tr>
+      <th>Distribuidor</th>
+      <th>Región</th>
+      <th>Producto</th>
+      <th>Cantidad</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr *ngFor="let producto of productos">
+      <td>{{ producto.Distribuidor }}</td>
+      <td>{{ producto.Region }}</td>
+      <td>{{ producto.Nombre }}</td>
+      <td>{{ producto.Cantidad }}</td>
+    </tr>
+    </tbody>
+  </table>
+  <div class="boton-container">
+    <button (click)="exportarReporte()">Exportar a Excel</button>
+    <button (click)="backToAdmin()" class="boton-volver">Volver</button>
+  </div>
+</div>

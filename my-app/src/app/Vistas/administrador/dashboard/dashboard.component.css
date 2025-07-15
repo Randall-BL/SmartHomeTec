@@ -1,0 +1,23 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to right, #6bc1b2, #3c8574); /* Gradiente en tonos esmeralda */
+  border-radius: 10px;
+  height: 100vh;
+}
+
+
+.card {
+  height: 100%; /* Asegura que todas las tarjetas tengan la misma altura */
+}
+
+.canvas {
+  height: 200px; /* Ajusta el tamaño del canvas si es necesario */
+}
+
+.container {
+  margin-top: 20px; /* Margen superior para centrar mejor el contenido */
+}
